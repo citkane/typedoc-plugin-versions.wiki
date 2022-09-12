@@ -1,4 +1,4 @@
-Typedoc-plugin-versions will always give priority to "stable" and "dev" versions explicitly set in the user options.
+*Typedoc-plugin-versions* gives priority to "stable" and "dev" versions explicitly set in the [user options](https://github.com/citkane/typedoc-plugin-versions#options).
 
 if no versions are explicitly set, it will automatically infer these links according to the [Semantic Versioning Specification](https://semver.org/#semantic-versioning-specification-semver).
 ### Examples
